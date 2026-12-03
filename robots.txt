@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmedax2025.github.io/X-SITE/sitemap.xml
